@@ -4,4 +4,5 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
+RUN cp "$(ls /app/*NotoNaskhArabic-Bold.ttf | head -1)" /app/NotoNaskhArabic-Bold.ttf
 CMD ["python", "bot.py"]
