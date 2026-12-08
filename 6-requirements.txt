@@ -1,0 +1,6 @@
+python-telegram-bot[webhooks]==22.8
+edge-tts>=7.4.2
+Pillow
+arabic-reshaper
+python-bidi
+numpy
